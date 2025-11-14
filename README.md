@@ -1,12 +1,35 @@
-# React + Vite
+# News-App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive news reader frontend built with **React** and **Vite**.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project overview
+`News-App` is a single-page React application built using with Vite that provides a clean interface for browsing news articles. The project contains frontend code, an `.env` file (client environment variables), and ESLint configuration.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Key features
+
+- Browse latest headlines (by category).  
+- Search articles by keyword.  
+- View article details and open original source links.   
+- Responsive layout for desktop.  
+- ESLint configured for code quality.
+
+---
+
+## Tech stack
+
+- **Frontend:** React (project is a React + Vite application).  
+- **Build tool:** Vite.  
+- **Linting:** ESLint (`eslint.config.js` present).  
+- **Styling:** CSS / CSS Modules / Tailwind / Styled Components.  
+- **Data source:** NewsAPI.org, GNews  
+- **Key libraries:** axios, react-router-dom
+
+---
+
+
+
+
